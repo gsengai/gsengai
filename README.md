@@ -100,6 +100,8 @@ There is also a quiet nod to [Sengai Gibon](https://en.wikipedia.org/wiki/Sengai
 
 Fittingly for a project about AI transparency: this was built with [Claude Code](https://claude.com/claude-code), Anthropic's agentic coding tool. The bulk of the implementation was done with Claude Fable 5, the release engineering with Claude Opus 4.8, and the 0.3–0.4 security hardening, SDK compatibility and native-signing work, and releases with Claude Opus 5.5. Design decisions, review, and direction are the maintainer's.
 
+**Contributors:** Dominik Ertl ([@ertlgit](https://github.com/ertlgit)), maintainer, and Claude ([@claude](https://github.com/claude), Anthropic) through Claude Code, contributing code, tests, and documentation. Claude's work is committed under its own author identity or credited with a `Co-Authored-By: Claude` trailer, so the history shows which changes it wrote.
+
 ## License
 
 Apache-2.0
