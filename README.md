@@ -86,6 +86,10 @@ An HTTP detection endpoint is under consideration (see [ROADMAP.md](./ROADMAP.md
 
 Taking this to real users involves choices this README does not make for you: signing certificates, evidence-store topology across multiple instances, and how the wrappers should behave when the store is unavailable. See [docs/production.md](./docs/production.md).
 
+## Project status
+
+gsengai is feature-complete for its current scope and in **low-maintenance mode** (ADR-0044): security fixes and dependency updates that keep CI green are handled; new features and optional major upgrades are deferred. The deferred items are listed in [ROADMAP.md](./ROADMAP.md#maintenance-status). Issues and pull requests are still welcome.
+
 ## About the name
 
 The name combines the Bavarian *gseng* — "seen" — with AI. The project helps teams make AI-system behavior, disclosures, labels, and evidence visible.
@@ -95,6 +99,8 @@ There is also a quiet nod to [Sengai Gibon](https://en.wikipedia.org/wiki/Sengai
 ## Built with
 
 Fittingly for a project about AI transparency: this was built with [Claude Code](https://claude.com/claude-code), Anthropic's agentic coding tool. The bulk of the implementation was done with Claude Fable 5, the release engineering with Claude Opus 4.8, and the 0.3–0.4 security hardening, SDK compatibility and native-signing work, and releases with Claude Opus 5.5. Design decisions, review, and direction are the maintainer's.
+
+**Contributors:** Dominik Ertl ([@ertlgit](https://github.com/ertlgit)), maintainer, and Claude ([@claude](https://github.com/claude), Anthropic) through Claude Code, contributing code, tests, and documentation. Claude's work is committed under its own author identity or credited with a `Co-Authored-By: Claude` trailer, so the history shows which changes it wrote.
 
 ## License
 
