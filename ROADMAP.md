@@ -4,6 +4,16 @@ This project provides the technical marking and logging layer that supports comp
 
 The roadmap below is a set of directions, not dated commitments. Priorities shift with what people actually need, so the best signal is an issue describing your use case.
 
+## Maintenance status
+
+Since December 2026 the project is in low-maintenance mode (ADR-0044). What continues: security fixes, dependency updates that keep `main` green, and keeping the tested Node versions supported. What waits: new features, including everything under "Near-term" and "Under consideration" below, and optional major upgrades.
+
+Deferred upkeep, in the order it is due:
+
+- **CI on Node 24 / 26** before Node 22 reaches end of life (April 2027). The four gates already pass locally on Node 24.24.0 and 26.15.0; what remains is moving the CI matrix without renaming the required checks.
+- **tsup 9**, to clear a low-severity `esbuild` advisory that concerns esbuild's development server on Windows, which this project does not use.
+- **`@contentauth/c2pa-node` 0.12.x** (with `@contentauth/c2pa-types` 0.8) and **c2patool 0.27.23**. The pinned 0.9.10 and 0.27.22 keep working; an upgrade needs the settings re-check and backend-equivalence check described in AGENTS.md, so it is done deliberately rather than as a routine update.
+
 ## Available today (v0.4)
 
 - Append-only, hash-chained evidence store (SQLite) with JSONL, CSV, and Markdown audit-report exports, and the `gsengai-audit` CLI.

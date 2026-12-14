@@ -86,6 +86,10 @@ An HTTP detection endpoint is under consideration (see [ROADMAP.md](./ROADMAP.md
 
 Taking this to real users involves choices this README does not make for you: signing certificates, evidence-store topology across multiple instances, and how the wrappers should behave when the store is unavailable. See [docs/production.md](./docs/production.md).
 
+## Project status
+
+gsengai is feature-complete for its current scope and in **low-maintenance mode** (ADR-0044): security fixes and dependency updates that keep CI green are handled; new features and optional major upgrades are deferred. The deferred items are listed in [ROADMAP.md](./ROADMAP.md#maintenance-status). Issues and pull requests are still welcome.
+
 ## About the name
 
 The name combines the Bavarian *gseng* — "seen" — with AI. The project helps teams make AI-system behavior, disclosures, labels, and evidence visible.
