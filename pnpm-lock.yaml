@@ -157,8 +157,8 @@ importers:
         version: link:../core
     devDependencies:
       '@contentauth/c2pa-types':
-        specifier: ^0.7.6
-        version: 0.7.6
+        specifier: ^0.8.0
+        version: 0.8.0
       tsup:
         specifier: ^8.0.0
         version: 8.5.1(postcss@8.5.33)(tsx@4.23.0)(typescript@5.9.3)
@@ -316,6 +316,9 @@ packages:
 
   '@contentauth/c2pa-types@0.7.6':
     resolution: {integrity: sha512-C7khzKdmdXilaEHEtkjCMzRzu1js+/Uk+cTdcJtaYAY7+Zce5gfYn3S/hgjg0da4SsvH4kOMVqWwH4ZfnS1kvw==}
+
+  '@contentauth/c2pa-types@0.8.0':
+    resolution: {integrity: sha512-JGqhFynV2fcz1HnbkhDciZ+4N2Ul4w5cnPMOJ5OXlrQ5frGrQTXhrIZCop9FbjaA2OB5k9Q6vVLxVrEiYMhcsw==}
 
   '@contentauth/c2pa-utilities@0.3.2':
     resolution: {integrity: sha512-ZqFAUdSCID18cpfRWPwRRPG/p0cjSnt06IOmkUuQCGtStGm672ZucNk8xnrpV8dQuZwVW0DZWixgh5HMVQ96ug==}
@@ -1981,6 +1984,8 @@ snapshots:
       - supports-color
 
   '@contentauth/c2pa-types@0.7.6': {}
+
+  '@contentauth/c2pa-types@0.8.0': {}
 
   '@contentauth/c2pa-utilities@0.3.2':
     dependencies:

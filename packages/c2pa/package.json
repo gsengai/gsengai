@@ -35,7 +35,7 @@
     "@gsengai/core": "workspace:^"
   },
   "devDependencies": {
-    "@contentauth/c2pa-types": "^0.7.6",
+    "@contentauth/c2pa-types": "^0.8.0",
     "tsup": "^8.0.0",
     "typescript": "^5.6.0"
   },
